@@ -5,9 +5,13 @@ Evil Hat Productions website: https://www.evilhat.com/home/
 Information on Monster of the Week, including free resources, can be found here:
 https://www.evilhat.com/home/monster-of-the-week-resources/
 
+
 Source books for Monster of the Week include:
+
   Monster of the Week
+ 
   Tomb of Mysteries
+
 Both can be purchased at your local game store or through the Evil Hat Productions Website.
 
 
