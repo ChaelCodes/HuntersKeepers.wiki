@@ -8,9 +8,9 @@ https://www.evilhat.com/home/monster-of-the-week-resources/
 
 Source books for Monster of the Week include:
 
-_  Monster of the Week_
+  * _Monster of the Week_
  
-  _Tomb of Mysteries_
+  * _Tomb of Mysteries_
 
 Both can be purchased at your local game store or through the Evil Hat Productions Website.
 
