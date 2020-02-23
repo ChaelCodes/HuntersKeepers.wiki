@@ -1,1 +1,1 @@
-_Placeholder page_
+Hunters are the characters that players play in [Monster of the Week](https://github.com/ChaelCodes/HuntersKeepers/wiki/Monster-of-the-Week-(MotW))(MotW). They utilize [Playbooks](https://github.com/ChaelCodes/HuntersKeepers/wiki/Playbooks)as a class system to provide outlines for [Moves](https://github.com/ChaelCodes/HuntersKeepers/wiki/Moves). A Hunter's job is to track down and deal with dangerous monsters through solving mysteries while shielding the average populace from the weird and unnatural. It's dangerous work, but someone has to do it.
