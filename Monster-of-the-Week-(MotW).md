@@ -1,4 +1,4 @@
-Monster of the Week is a pen and paper game by Evil Hat Productions that runs on the FATE system. The premise is the players, called Hunters, are to solve a mystery that involves a monster. The Keeper, which is the equivalent of the Dungeon Master in D&D, guides Hunters through the story. All players involved are encouraged to create a story with their characters and environment.
+Monster of the Week is a pen and paper game by Evil Hat Productions that runs on the FATE system. The premise is the players, called [Hunters](https://github.com/ChaelCodes/HuntersKeepers/wiki/Hunter), are to solve a mystery that involves a monster. The [Keeper](https://github.com/ChaelCodes/HuntersKeepers/wiki/Keeper), which is the equivalent of the Dungeon Master in D&D, guides Hunters through the story. All players involved are encouraged to create a story with their characters and environment.
 
 
 Evil Hat Productions website: https://www.evilhat.com/home/
