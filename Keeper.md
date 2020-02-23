@@ -1,1 +1,1 @@
-_Placeholder page_
+Keepers are the story's facilitator for the game [Monster of the Week](https://github.com/ChaelCodes/HuntersKeepers/wiki/Monster-of-the-Week-(MotW)) (MotW). They give the players a mystery to send [Hunters](https://github.com/ChaelCodes/HuntersKeepers/wiki/Hunter) through, providing settings and non-player characters to interact with. It is the Keeper's job to bring the dangers of the weird and unnatural to life while helping players create an engaging story.
